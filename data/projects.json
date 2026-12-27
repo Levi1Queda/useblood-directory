@@ -2116,6 +2116,12 @@
   "desc": "ISO/IEC 18004 QR code encoder with a terminal half-block renderer."
  },
  {
+  "name": "blood-wayland",
+  "url": "https://github.com/Levi1Queda/blood-wayland",
+  "cat": "platform",
+  "desc": "Generate typed Wayland client and server bindings from XML with direct libwayland FFI and test an xdg-shell window in headless Linux CI."
+ },
+ {
   "name": "blood-wayland-shm",
   "url": "https://github.com/adonm/blood-wayland-shm",
   "cat": "platform",
