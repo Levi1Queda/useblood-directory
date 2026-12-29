@@ -2518,5 +2518,12 @@
   "url": "https://github.com/aoprisan/ccsync/tree/main/blood",
   "cat": "devtools",
   "desc": "Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI."
+ },
+ {
+  "name": "runut",
+  "url": "https://github.com/satyakwok/runut",
+  "cat": "devtools",
+  "desc": "Finds failed requests in JSON and logfmt logs and groups them by the first problem seen.",
+  "demo": "https://runut.satyakwok.dev"
  }
 ]
